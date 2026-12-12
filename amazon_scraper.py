@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Amazon Product Scraper — Ready to Sell
+Amazon Product Scraper
 =========================================
 Extracts product data from Amazon search results or product pages.
 
@@ -12,7 +12,6 @@ Usage:
     python amazon_scraper.py --query "gaming chair" --output results.xlsx
     python amazon_scraper.py --urls urls.txt (one product URL per line)
 
-Author: Jajjari Mosesdas — Available on PeoplePerHour / Fiverr
 """
 
 import argparse

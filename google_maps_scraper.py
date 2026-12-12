@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Google Maps Business Scraper — Ready to Sell
+Google Maps Business Scraper
 ==============================================
 Extracts business listings from Google Maps search results.
 
@@ -16,7 +16,6 @@ Pro tip: Use specific area queries for best results.
     "estate agents Islington London"
     "gyms near E14 London"
 
-Author: Jajjari Mosesdas — Available on PeoplePerHour / Fiverr
 """
 
 import argparse

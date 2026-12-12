@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-YouTube Video Data Scraper — Ready to Sell
+YouTube Video Data Scraper
 ============================================
 Extracts video data from YouTube search results or channels.
 
@@ -12,7 +12,6 @@ Usage:
     python youtube_scraper.py --query "product review" --output reviews.xlsx
     python youtube_scraper.py --channel "https://youtube.com/@channel" --limit 50
 
-Author: Jajjari Mosesdas — Available on PeoplePerHour / Fiverr
 """
 
 import argparse

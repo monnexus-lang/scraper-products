@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets / local config
+.env
+*.pem
+
+# Generated outputs — may contain collected personal data
+*.csv
+*.xlsx
+*.xls
+output/
+outputs/
+results/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
